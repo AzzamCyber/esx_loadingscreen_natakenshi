@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading Screen</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="container">
+        <div id="overlay"></div>
+        <div id="video-container">
+            <iframe id="bg-video" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+        <div id="ui-layer">
+            <div class="logo-area">
+                <!-- Placeholder for Logo if you have one, else text -->
+                <h1 id="server-name">ESX CITY</h1>
+            </div>
+            
+            <div id="admin-panel" class="hidden">
+                <div class="panel-box">
+                    <h2>Admin Control</h2>
+                    <p>Enter YouTube URL to change background.</p>
+                    <input type="text" id="video-input" placeholder="https://www.youtube.com/watch?v=...">
+                    <div class="btn-group">
+                        <button id="btn-submit">Update Video</button>
+                        <button id="btn-close">Close Menu</button>
+                    </div>
+                    <p id="status-msg"></p>
+                </div>
+            </div>
+
+            <div id="footer">
+                <p>Loading... Please wait. Press <span>F2</span> to open Admin Panel.</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
